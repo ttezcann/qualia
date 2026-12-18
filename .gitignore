@@ -1,0 +1,6 @@
+.Rproj.user
+.Rhistory
+.RData
+*.tar.gz
+qualia.Rcheck/
+inst/app/qualia-saves/

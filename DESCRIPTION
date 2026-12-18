@@ -1,0 +1,15 @@
+Package: qualia
+Title: Scaffolding Deductive Qualitative Analysis
+Version: 0.1.0
+Authors@R: person("Tolga", "Tezcan", email = "tolga.tezcan@gmail.com", role = c("aut", "cre"))
+Description: A Shiny app for deductive qualitative analysis: build a
+    provisional model and working hypotheses, code textual data, link
+    excerpts as evidence and export a Word report.
+License: MIT + file LICENSE
+URL: https://github.com/ttezcann/qualia, https://qualia-docs.ttezcan.com/
+BugReports: https://github.com/ttezcann/qualia/issues
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: shiny, shinyFeedback, shinyjs, dplyr, readr, officer, flextable,
+    xml2, htmltools, jsonlite, rsvg
+Suggests: rstudioapi, systemfonts
