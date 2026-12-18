@@ -1,6 +1,6 @@
 Package: qualia
-Title: Scaffolding Deductive Qualitative Analysis
-Version: 0.1.1
+Title: R Shiny app for coding qualitative text
+Version: 0.1.2
 Authors@R: person("Tolga", "Tezcan", email = "tolga.tezcan@gmail.com", role = c("aut", "cre"))
 Description: Qualia is an R Shiny app for coding qualitative text. It
     follows the principles of deductive qualitative analysis (DQA) and
