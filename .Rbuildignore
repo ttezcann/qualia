@@ -1,5 +1,4 @@
 ^tools$
-^LICENSE\.md$
 ^README\.md$
 ^\.Rproj\.user$
 ^.*\.Rproj$

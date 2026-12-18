@@ -1,8 +1,10 @@
 # Qualia
 
-A Shiny app for deductive qualitative analysis: build a provisional model and
-working hypotheses, code textual data, link excerpts as evidence and export a
-Word report.
+Qualia is an R Shiny app for coding qualitative text.
+
+It follows the principles of deductive qualitative analysis (DQA) and grounded theory (GT).
+
+It organizes codes, develops a conceptual model and records how texts bear on working hypotheses.
 
 ## Install
 
@@ -21,3 +23,7 @@ Projects are saved in a `qualia-saves` folder inside your current working folder
 ## Documentation
 
 <https://qualia-docs.ttezcan.com/>
+
+## License
+
+MIT

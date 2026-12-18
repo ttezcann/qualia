@@ -1,10 +1,11 @@
 Package: qualia
 Title: Scaffolding Deductive Qualitative Analysis
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: person("Tolga", "Tezcan", email = "tolga.tezcan@gmail.com", role = c("aut", "cre"))
-Description: A Shiny app for deductive qualitative analysis: build a
-    provisional model and working hypotheses, code textual data, link
-    excerpts as evidence and export a Word report.
+Description: Qualia is an R Shiny app for coding qualitative text. It
+    follows the principles of deductive qualitative analysis (DQA) and
+    grounded theory (GT). It organizes codes, develops a conceptual model
+    and records how texts bear on working hypotheses.
 License: MIT + file LICENSE
 URL: https://github.com/ttezcann/qualia, https://qualia-docs.ttezcan.com/
 BugReports: https://github.com/ttezcann/qualia/issues
